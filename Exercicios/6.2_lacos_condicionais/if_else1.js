@@ -6,7 +6,7 @@
 
  idade = read.questionInt("Digite a idade do doador: ");
 
- fez_doacao = read.question("O doador já fez doação antes? (s/n): ");
+ fez_doacao = read.question("O doador ja fez doacao antes? (s/n): ");
 
  fez_doacao_bool = fez_doacao.toLocaleLowerCase() === "s";
 
